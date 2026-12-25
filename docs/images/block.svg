@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 960" width="1400" height="960" role="img" aria-labelledby="t"><title id="t">BARAM-HPM-JTAG R1.0 블록도</title>
+<rect x="0" y="0" width="1400" height="960" rx="0" fill="#fff" stroke="none" stroke-width="1"/>
+<defs><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#666"/></marker><marker id="j" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2f6fd6"/></marker><marker id="u" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2e9e5b"/></marker><marker id="e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d9801a"/></marker></defs>
+<text x="40" y="50" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="26" font-weight="bold" text-anchor="start" fill="#222">BARAM-HPM-JTAG R1.0 — Block Diagram</text>
+<rect x="500" y="100" width="300" height="480" rx="14" fill="#3563ae" stroke="#1f3f75" stroke-width="2"/>
+<text x="650" y="514" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="23" font-weight="bold" text-anchor="middle" fill="#fff">HPM5301IEG1</text>
+<text x="650" y="538" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#dfe8f7">RISC-V 360 MHz · 플래시 1 MB · SRAM 288 KB</text>
+<text x="650" y="558" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#dfe8f7">USB High-Speed PHY 내장</text>
+<rect x="40" y="114" width="180" height="58" rx="8" fill="#f5f8fe" stroke="#2f6fd6" stroke-width="1.8"/>
+<text x="130" y="139" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">USB-C</text>
+<text x="130" y="159" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#555">PC 연결</text>
+<rect x="262" y="114" width="150" height="58" rx="8" fill="#f5f8fe" stroke="#2f6fd6" stroke-width="1.8"/>
+<text x="337" y="139" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">USBLC6-2SC6</text>
+<text x="337" y="159" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#555">ESD 보호</text>
+<path d="M222 143L260 143" stroke="#666" stroke-width="1.8" fill="none" marker-start="url(#g)" marker-end="url(#g)"/>
+<path d="M414 143L498 143" stroke="#666" stroke-width="1.8" fill="none" marker-start="url(#g)" marker-end="url(#g)"/>
+<text x="514" y="148" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#fff">USB0</text>
+<rect x="40" y="192" width="180" height="58" rx="8" fill="#f8f5fd" stroke="#7a4fc9" stroke-width="1.8"/>
+<text x="130" y="217" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">H6 MCU JTAG</text>
+<text x="130" y="237" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#555">패드, 다운로드 지그용</text>
+<path d="M222 221L498 221" stroke="#666" stroke-width="1.8" fill="none" marker-start="url(#g)" marker-end="url(#g)"/>
+<text x="514" y="226" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#fff">JTAG</text>
+<rect x="40" y="270" width="180" height="58" rx="8" fill="#f7f7f7" stroke="#777" stroke-width="1.8"/>
+<text x="130" y="295" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">DFU · RST 버튼</text>
+<text x="130" y="315" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#555">다운로드 모드 · 리셋</text>
+<path d="M222 299L498 299" stroke="#666" stroke-width="1.8" fill="none" marker-end="url(#g)"/>
+<text x="514" y="304" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#fff">BOOT1 · RESETN</text>
+<rect x="40" y="348" width="180" height="58" rx="8" fill="#f7f7f7" stroke="#777" stroke-width="1.8"/>
+<text x="130" y="373" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">크리스털</text>
+<text x="130" y="393" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#555">24 MHz</text>
+<path d="M222 377L498 377" stroke="#666" stroke-width="1.8" fill="none" marker-end="url(#g)"/>
+<text x="514" y="382" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#fff">XTAL</text>
+<rect x="40" y="426" width="180" height="58" rx="8" fill="#f7f7f7" stroke="#777" stroke-width="1.8"/>
+<text x="130" y="451" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">ACT · USR LED</text>
+<text x="130" y="471" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#555">빨강 · 흰색</text>
+<path d="M498 455L222 455" stroke="#666" stroke-width="1.8" fill="none" marker-end="url(#g)"/>
+<text x="514" y="460" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#fff">GPIO</text>
+<rect x="1170" y="114" width="190" height="58" rx="8" fill="#f7f7f7" stroke="#777" stroke-width="1.8"/>
+<text x="1265" y="139" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">CN1 JTAG</text>
+<text x="1265" y="159" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#555">1.25 mm 10핀</text>
+<rect x="1170" y="214" width="190" height="58" rx="8" fill="#f7f7f7" stroke="#777" stroke-width="1.8"/>
+<text x="1265" y="239" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">CN3 SWD</text>
+<text x="1265" y="259" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#555">1.25 mm 6핀</text>
+<rect x="1170" y="314" width="190" height="58" rx="8" fill="#f7f7f7" stroke="#777" stroke-width="1.8"/>
+<text x="1265" y="339" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">H5 ESP32</text>
+<text x="1265" y="359" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#555">2.54 mm 7핀 헤더</text>
+<rect x="1170" y="414" width="190" height="58" rx="8" fill="#f7f7f7" stroke="#777" stroke-width="1.8"/>
+<text x="1265" y="439" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">CN2 ESP32</text>
+<text x="1265" y="459" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#555">1.25 mm 6핀</text>
+<rect x="860" y="150" width="170" height="58" rx="8" fill="#f5f8fe" stroke="#2f6fd6" stroke-width="1.8"/>
+<text x="945" y="175" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">JTAG · SWD</text>
+<text x="945" y="195" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#555">33 Ω · ESD</text>
+<path d="M802 179L858 179" stroke="#2f6fd6" stroke-width="1.8" fill="none" marker-start="url(#j)" marker-end="url(#j)"/>
+<text x="786" y="184" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="end" fill="#fff">SPI1 · SPI2 · GPIO</text>
+<path d="M1030 179L1066 179" stroke="#2f6fd6" stroke-width="1.8" fill="none"/>
+<path d="M1066 129L1066 229" stroke="#2f6fd6" stroke-width="1.8" fill="none"/>
+<path d="M1066 129L1168 129" stroke="#2f6fd6" stroke-width="1.8" fill="none" marker-end="url(#j)"/>
+<path d="M1066 229L1168 229" stroke="#2f6fd6" stroke-width="1.8" fill="none" marker-end="url(#j)"/>
+<rect x="860" y="264" width="170" height="58" rx="8" fill="#f3fbf6" stroke="#2e9e5b" stroke-width="1.8"/>
+<text x="945" y="289" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">타깃 UART</text>
+<text x="945" y="309" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#555">TX 33 Ω · RX 1 kΩ</text>
+<path d="M802 293L858 293" stroke="#2e9e5b" stroke-width="1.8" fill="none" marker-start="url(#u)" marker-end="url(#u)"/>
+<text x="786" y="298" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="end" fill="#fff">UART2 (ISP: UART0)</text>
+<path d="M1030 293L1100 293" stroke="#2e9e5b" stroke-width="1.8" fill="none"/>
+<path d="M1100 157L1100 457" stroke="#2e9e5b" stroke-width="1.8" fill="none"/>
+<path d="M1100 157L1168 157" stroke="#2e9e5b" stroke-width="1.8" fill="none" marker-end="url(#u)"/>
+<path d="M1100 257L1168 257" stroke="#2e9e5b" stroke-width="1.8" fill="none" marker-end="url(#u)"/>
+<path d="M1100 357L1168 357" stroke="#2e9e5b" stroke-width="1.8" fill="none" marker-end="url(#u)"/>
+<path d="M1100 457L1168 457" stroke="#2e9e5b" stroke-width="1.8" fill="none" marker-end="url(#u)"/>
+<rect x="860" y="378" width="170" height="58" rx="8" fill="#fef8f1" stroke="#d9801a" stroke-width="1.8"/>
+<text x="945" y="403" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">자동 다운로드</text>
+<text x="945" y="423" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#555">DTR · RTS → Q1 · Q2</text>
+<path d="M802 407L858 407" stroke="#d9801a" stroke-width="1.8" fill="none" marker-end="url(#e)"/>
+<text x="786" y="412" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="end" fill="#fff">GPIO</text>
+<path d="M1030 407L1066 407" stroke="#d9801a" stroke-width="1.8" fill="none"/>
+<path d="M1066 329L1066 429" stroke="#d9801a" stroke-width="1.8" fill="none"/>
+<path d="M1066 329L1168 329" stroke="#d9801a" stroke-width="1.8" fill="none" marker-end="url(#e)"/>
+<path d="M1066 429L1168 429" stroke="#d9801a" stroke-width="1.8" fill="none" marker-end="url(#e)"/>
+<rect x="24" y="640" width="1352" height="290" rx="10" fill="#fffdfd" stroke="#e3b5b5" stroke-width="1"/>
+<text x="40" y="668" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="16" font-weight="bold" text-anchor="start" fill="#d64545">전원</text>
+<rect x="40" y="764" width="130" height="54" rx="8" fill="#fef5f5" stroke="#d64545" stroke-width="1.8"/>
+<text x="105" y="787" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">USB-C</text>
+<text x="105" y="807" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#555">5 V</text>
+<rect x="212" y="764" width="130" height="54" rx="8" fill="#fef5f5" stroke="#d64545" stroke-width="1.8"/>
+<text x="277" y="787" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">PTC</text>
+<text x="277" y="807" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#555">0.5 A</text>
+<rect x="384" y="764" width="150" height="54" rx="8" fill="#fef5f5" stroke="#d64545" stroke-width="1.8"/>
+<text x="459" y="787" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">LM66100</text>
+<text x="459" y="807" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#555">역전류 차단</text>
+<rect x="576" y="764" width="110" height="54" rx="8" fill="#fef5f5" stroke="#d64545" stroke-width="1.8"/>
+<text x="631" y="787" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">5 V</text>
+<text x="631" y="807" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#555">VBUS</text>
+<path d="M172 791L210 791" stroke="#666" stroke-width="1.8" fill="none" marker-end="url(#g)"/>
+<path d="M344 791L382 791" stroke="#666" stroke-width="1.8" fill="none" marker-end="url(#g)"/>
+<path d="M536 791L574 791" stroke="#666" stroke-width="1.8" fill="none" marker-end="url(#g)"/>
+<path d="M686 791L726 791" stroke="#666" stroke-width="1.8" fill="none"/>
+<path d="M726 705L726 883" stroke="#666" stroke-width="1.8" fill="none"/>
+<path d="M726 705L766 705" stroke="#666" stroke-width="1.8" fill="none" marker-end="url(#g)"/>
+<rect x="768" y="678" width="150" height="54" rx="8" fill="#fef5f5" stroke="#d64545" stroke-width="1.8"/>
+<text x="843" y="701" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">XC6210B332</text>
+<text x="843" y="721" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#555">3.3 V LDO</text>
+<path d="M920 705L958 705" stroke="#666" stroke-width="1.8" fill="none" marker-end="url(#g)"/>
+<rect x="960" y="678" width="150" height="54" rx="8" fill="#fef5f5" stroke="#d64545" stroke-width="1.8"/>
+<text x="1035" y="710" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">+3V3</text>
+<path d="M1112 705L1150 705" stroke="#666" stroke-width="1.8" fill="none" marker-end="url(#g)"/>
+<rect x="1152" y="678" width="210" height="54" rx="8" fill="#fef5f5" stroke="#d64545" stroke-width="1.8"/>
+<text x="1257" y="701" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">MCU · 주변 회로</text>
+<text x="1257" y="721" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#555">VDD_SOC 는 MCU 내장 DCDC</text>
+<path d="M726 791L766 791" stroke="#666" stroke-width="1.8" fill="none" marker-end="url(#g)"/>
+<rect x="768" y="764" width="150" height="54" rx="8" fill="#fef5f5" stroke="#d64545" stroke-width="1.8"/>
+<text x="843" y="787" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">LDL1117S33</text>
+<text x="843" y="807" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#555">3.3 V LDO</text>
+<path d="M920 791L958 791" stroke="#666" stroke-width="1.8" fill="none" marker-end="url(#g)"/>
+<rect x="960" y="764" width="150" height="54" rx="8" fill="#fef5f5" stroke="#d64545" stroke-width="1.8"/>
+<text x="1035" y="787" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">3V3_O 스위치</text>
+<text x="1035" y="807" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#555">SW1, 표시 LED</text>
+<path d="M1112 791L1150 791" stroke="#666" stroke-width="1.8" fill="none" marker-end="url(#g)"/>
+<rect x="1152" y="764" width="210" height="54" rx="8" fill="#fef5f5" stroke="#d64545" stroke-width="1.8"/>
+<text x="1257" y="787" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">커넥터 3V3 핀</text>
+<text x="1257" y="807" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#555">H5 · CN1 · CN3 (타깃 전원)</text>
+<path d="M726 883L766 883" stroke="#666" stroke-width="1.8" fill="none" marker-end="url(#g)"/>
+<rect x="768" y="856" width="150" height="54" rx="8" fill="#fef5f5" stroke="#d64545" stroke-width="1.8"/>
+<text x="843" y="879" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">커넥터 5V 핀</text>
+<text x="843" y="899" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#555">H5 · CN2</text>
+</svg>

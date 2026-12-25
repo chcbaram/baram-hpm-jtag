@@ -1,0 +1,317 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1130" width="1400" height="1130" role="img" aria-labelledby="t"><title id="t">BARAM-HPM-JTAG R1.0 커넥터 핀맵</title>
+<rect x="0" y="0" width="1400" height="1130" rx="0" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="40" y="50" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="26" font-weight="bold" text-anchor="start" fill="#222">BARAM-HPM-JTAG R1.0 — Connector Pinout</text>
+<text x="40" y="78" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#555">보드 윗면 기준 · T_TX/T_RX 는 타깃 기준 이름 (타깃의 TX 를 T_TX 에, RX 를 T_RX 에 그대로 연결)</text>
+<rect x="250" y="262" width="840" height="600" rx="20" fill="#3563ae" stroke="#1f3f75" stroke-width="2"/>
+<circle cx="286" cy="298" r="24" fill="#c98a5a" stroke="none"/>
+<circle cx="286" cy="298" r="15" fill="#fff" stroke="none"/>
+<circle cx="286" cy="826" r="24" fill="#c98a5a" stroke="none"/>
+<circle cx="286" cy="826" r="15" fill="#fff" stroke="none"/>
+<circle cx="1054" cy="298" r="24" fill="#c98a5a" stroke="none"/>
+<circle cx="1054" cy="298" r="15" fill="#fff" stroke="none"/>
+<circle cx="1054" cy="826" r="24" fill="#c98a5a" stroke="none"/>
+<circle cx="1054" cy="826" r="15" fill="#fff" stroke="none"/>
+<rect x="612" y="517.2" width="92" height="92" rx="5" fill="#1d1d1d" stroke="none" stroke-width="1"/>
+<text x="658" y="564.2" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#eee">HPM5301</text>
+<text x="658" y="583.2" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#aaa">RISC-V</text>
+<text x="658" y="694" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="25" font-weight="bold" text-anchor="middle" fill="#fff">BARAM-HPM-JTAG</text>
+<text x="658" y="720.4" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#fff">R1.0</text>
+<rect x="351.8" y="288.4" width="22" height="12" rx="2" fill="#ff6b6b" stroke="none" stroke-width="1"/>
+<text x="362.8" y="326.8" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff">ACT</text>
+<rect x="409.4" y="288.4" width="22" height="12" rx="2" fill="#f4f4f4" stroke="none" stroke-width="1"/>
+<text x="420.4" y="326.8" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff">USR</text>
+<rect x="313.4" y="442" width="22" height="12" rx="2" fill="#7fe07f" stroke="none" stroke-width="1"/>
+<text x="341.2" y="452.8" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#fff">PWR</text>
+<rect x="460.6" y="278.8" width="36" height="48" rx="5" fill="#e4dfd5" stroke="#999" stroke-width="1"/>
+<circle cx="478.6" cy="302.8" r="12" fill="#bfb4a2" stroke="none"/>
+<text x="478.6" y="347.2" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff">EN</text>
+<rect x="512.8" y="278.8" width="36" height="48" rx="5" fill="#e4dfd5" stroke="#999" stroke-width="1"/>
+<circle cx="530.8" cy="302.8" r="12" fill="#bfb4a2" stroke="none"/>
+<text x="530.8" y="347.2" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff">BOOT</text>
+<rect x="265.6" y="666.4" width="48" height="36" rx="5" fill="#e4dfd5" stroke="#999" stroke-width="1"/>
+<circle cx="289.6" cy="684.4" r="12" fill="#bfb4a2" stroke="none"/>
+<text x="319.6" y="689.4" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#fff">DFU</text>
+<rect x="265.6" y="721.6" width="48" height="36" rx="5" fill="#e4dfd5" stroke="#999" stroke-width="1"/>
+<circle cx="289.6" cy="739.6" r="12" fill="#bfb4a2" stroke="none"/>
+<text x="319.6" y="744.6" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#fff">RST</text>
+<rect x="690" y="813.2" width="80" height="28" rx="4" fill="#e8e8e8" stroke="#999" stroke-width="1"/>
+<rect x="734" y="818.2" width="30" height="18" rx="3" fill="#555" stroke="none" stroke-width="1"/>
+<text x="730" y="804.4" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff">3V3_O</text>
+<text x="682" y="832.2" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="end" fill="#fff">OFF</text>
+<text x="778" y="832.2" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#fff">ON</text>
+<rect x="825.8" y="827.2" width="22" height="12" rx="2" fill="#ff6b6b" stroke="none" stroke-width="1"/>
+<rect x="240.4" y="506" width="100" height="112" rx="11" fill="#d5d7db" stroke="#777" stroke-width="1"/>
+<text x="224" y="552" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="17" font-weight="bold" text-anchor="end" fill="#222">USB-C</text>
+<text x="224" y="573" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="normal" text-anchor="end" fill="#555">5V 입력</text>
+<text x="224" y="592" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="normal" text-anchor="end" fill="#555">USB 2.0 High-Speed</text>
+<text x="224" y="707" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="normal" text-anchor="end" fill="#555">DFU 를 누른 채 RST</text>
+<text x="224" y="726" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="normal" text-anchor="end" fill="#555">→ 다운로드 모드</text>
+<rect x="565.6" y="271.6" width="216" height="33.12" rx="2" fill="#1d1d1d" stroke="none" stroke-width="1"/>
+<rect x="577.78" y="283.42" width="9" height="9" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<path d="M582.28 282.92L582.28 242" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="571.28" y="166" width="22" height="76" rx="4" fill="#d64545" stroke="none" stroke-width="1"/>
+<rect x="573.28" y="221" width="18" height="18" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="582.28" y="234" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#d64545">1</text>
+<text x="586.78" y="193.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff" transform="rotate(-90 586.78 193.5)">5V</text>
+<rect x="608.26" y="283.42" width="9" height="9" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<path d="M612.76 282.92L612.76 242" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="601.76" y="166" width="22" height="76" rx="4" fill="#d64545" stroke="none" stroke-width="1"/>
+<rect x="603.76" y="221" width="18" height="18" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="612.76" y="234" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#d64545">2</text>
+<text x="617.26" y="193.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff" transform="rotate(-90 617.26 193.5)">3V3</text>
+<rect x="638.74" y="283.42" width="9" height="9" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<path d="M643.24 282.92L643.24 242" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="632.24" y="166" width="22" height="76" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="634.24" y="221" width="18" height="18" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="643.24" y="234" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#3b3b3b">3</text>
+<text x="647.74" y="193.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff" transform="rotate(-90 647.74 193.5)">GND</text>
+<rect x="669.22" y="283.42" width="9" height="9" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<path d="M673.72 282.92L673.72 242" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="662.72" y="166" width="22" height="76" rx="4" fill="#2e9e5b" stroke="none" stroke-width="1"/>
+<rect x="664.72" y="221" width="18" height="18" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="673.72" y="234" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#2e9e5b">4</text>
+<text x="678.22" y="193.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff" transform="rotate(-90 678.22 193.5)">T_TX</text>
+<rect x="699.7" y="283.42" width="9" height="9" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<path d="M704.2 282.92L704.2 242" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="693.2" y="166" width="22" height="76" rx="4" fill="#2e9e5b" stroke="none" stroke-width="1"/>
+<rect x="695.2" y="221" width="18" height="18" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="704.2" y="234" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#2e9e5b">5</text>
+<text x="708.7" y="193.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff" transform="rotate(-90 708.7 193.5)">T_RX</text>
+<rect x="730.18" y="283.42" width="9" height="9" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<path d="M734.68 282.92L734.68 242" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="723.68" y="166" width="22" height="76" rx="4" fill="#d9801a" stroke="none" stroke-width="1"/>
+<rect x="725.68" y="221" width="18" height="18" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="734.68" y="234" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#d9801a">6</text>
+<text x="739.18" y="193.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff" transform="rotate(-90 739.18 193.5)">EN</text>
+<rect x="760.66" y="283.42" width="9" height="9" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<path d="M765.16 282.92L765.16 242" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="754.16" y="166" width="22" height="76" rx="4" fill="#d9801a" stroke="none" stroke-width="1"/>
+<rect x="756.16" y="221" width="18" height="18" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="765.16" y="234" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#d9801a">7</text>
+<text x="769.66" y="193.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff" transform="rotate(-90 769.66 193.5)">BOOT</text>
+<circle cx="582.28" cy="314.8" r="4.5" fill="#fff" stroke="none"/>
+<text x="673.72" y="135" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">H5 · ESP32 헤더</text>
+<text x="673.72" y="153" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#666">2.54 mm 1×7</text>
+<rect x="828.4" y="262" width="145.2" height="50.4" rx="3" fill="#e9dc9a" stroke="#8d8146" stroke-width="1"/>
+<rect x="934.7" y="314.44" width="7" height="12" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<path d="M938.2 314.44L938.2 259L963.2 246L963.2 242" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="952.2" y="166" width="22" height="76" rx="4" fill="#d64545" stroke="none" stroke-width="1"/>
+<rect x="954.2" y="221" width="18" height="18" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="963.2" y="234" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#d64545">1</text>
+<text x="967.7" y="193.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff" transform="rotate(-90 967.7 193.5)">5V</text>
+<rect x="919.7" y="314.44" width="7" height="12" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<path d="M923.2 314.44L923.2 259L938.2 246L938.2 242" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="927.2" y="166" width="22" height="76" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="929.2" y="221" width="18" height="18" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="938.2" y="234" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#3b3b3b">2</text>
+<text x="942.7" y="193.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff" transform="rotate(-90 942.7 193.5)">GND</text>
+<rect x="904.7" y="314.44" width="7" height="12" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<path d="M908.2 314.44L908.2 259L913.2 246L913.2 242" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="902.2" y="166" width="22" height="76" rx="4" fill="#2e9e5b" stroke="none" stroke-width="1"/>
+<rect x="904.2" y="221" width="18" height="18" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="913.2" y="234" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#2e9e5b">3</text>
+<text x="917.7" y="193.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff" transform="rotate(-90 917.7 193.5)">T_TX</text>
+<rect x="889.7" y="314.44" width="7" height="12" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<path d="M893.2 314.44L893.2 259L888.2 246L888.2 242" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="877.2" y="166" width="22" height="76" rx="4" fill="#2e9e5b" stroke="none" stroke-width="1"/>
+<rect x="879.2" y="221" width="18" height="18" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="888.2" y="234" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#2e9e5b">4</text>
+<text x="892.7" y="193.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff" transform="rotate(-90 892.7 193.5)">T_RX</text>
+<rect x="874.7" y="314.44" width="7" height="12" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<path d="M878.2 314.44L878.2 259L863.2 246L863.2 242" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="852.2" y="166" width="22" height="76" rx="4" fill="#d9801a" stroke="none" stroke-width="1"/>
+<rect x="854.2" y="221" width="18" height="18" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="863.2" y="234" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#d9801a">5</text>
+<text x="867.7" y="193.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff" transform="rotate(-90 867.7 193.5)">EN</text>
+<rect x="859.7" y="314.44" width="7" height="12" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<path d="M863.2 314.44L863.2 259L838.2 246L838.2 242" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="827.2" y="166" width="22" height="76" rx="4" fill="#d9801a" stroke="none" stroke-width="1"/>
+<rect x="829.2" y="221" width="18" height="18" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="838.2" y="234" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#d9801a">6</text>
+<text x="842.7" y="193.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff" transform="rotate(-90 842.7 193.5)">BOOT</text>
+<circle cx="954.4" cy="324.4" r="4.5" fill="#fff" stroke="none"/>
+<text x="900.7" y="135" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">CN2 · ESP32</text>
+<text x="900.7" y="153" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#666">1.25 mm 6핀</text>
+<rect x="1040.8" y="360.4" width="49.2" height="144" rx="3" fill="#e9dc9a" stroke="#555" stroke-width="1"/>
+<rect x="1023" y="466.7" width="14" height="7" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<path d="M1037 470.2L1096 470.2L1138 491.45L1152 491.45" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="1152" y="480.95" width="180" height="21" rx="4" fill="#d64545" stroke="none" stroke-width="1"/>
+<rect x="1155" y="482.95" width="22" height="17" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1166" y="495.95" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#d64545">1</text>
+<text x="1185" y="496.45" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13.5" font-weight="bold" text-anchor="start" fill="#fff">3V3</text>
+<text x="1324" y="495.95" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#fff">3V3_O 스위치</text>
+<rect x="1023" y="451.7" width="14" height="7" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<path d="M1037 455.2L1096 455.2L1138 467.95L1152 467.95" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="1152" y="457.45" width="180" height="21" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="1155" y="459.45" width="22" height="17" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1166" y="472.45" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#2f6fd6">2</text>
+<text x="1185" y="472.95" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13.5" font-weight="bold" text-anchor="start" fill="#fff">SWDIO</text>
+<text x="1324" y="472.45" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#fff">= TMS</text>
+<rect x="1023" y="436.7" width="14" height="7" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<path d="M1037 440.2L1096 440.2L1138 444.45L1152 444.45" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="1152" y="433.95" width="180" height="21" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="1155" y="435.95" width="22" height="17" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1166" y="448.95" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#2f6fd6">3</text>
+<text x="1185" y="449.45" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13.5" font-weight="bold" text-anchor="start" fill="#fff">SWCLK</text>
+<text x="1324" y="448.95" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#fff">= TCK</text>
+<rect x="1023" y="421.7" width="14" height="7" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<path d="M1037 425.2L1096 425.2L1138 420.95L1152 420.95" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="1152" y="410.45" width="180" height="21" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="1155" y="412.45" width="22" height="17" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1166" y="425.45" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#3b3b3b">4</text>
+<text x="1185" y="425.95" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13.5" font-weight="bold" text-anchor="start" fill="#fff">GND</text>
+<rect x="1023" y="406.7" width="14" height="7" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<path d="M1037 410.2L1096 410.2L1138 397.45L1152 397.45" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="1152" y="386.95" width="180" height="21" rx="4" fill="#2e9e5b" stroke="none" stroke-width="1"/>
+<rect x="1155" y="388.95" width="22" height="17" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1166" y="401.95" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#2e9e5b">5</text>
+<text x="1185" y="402.45" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13.5" font-weight="bold" text-anchor="start" fill="#fff">T_RX</text>
+<rect x="1023" y="391.7" width="14" height="7" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<path d="M1037 395.2L1096 395.2L1138 373.95L1152 373.95" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="1152" y="363.45" width="180" height="21" rx="4" fill="#2e9e5b" stroke="none" stroke-width="1"/>
+<rect x="1155" y="365.45" width="22" height="17" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1166" y="378.45" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#2e9e5b">6</text>
+<text x="1185" y="378.95" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13.5" font-weight="bold" text-anchor="start" fill="#fff">T_TX</text>
+<circle cx="1013.2" cy="470.2" r="4.5" fill="#fff" stroke="none"/>
+<text x="1152" y="350.95" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="16" font-weight="bold" text-anchor="start" fill="#222">CN3 · SWD</text>
+<text x="1254" y="350.95" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#666">1.25 mm 6핀</text>
+<text x="989.2" y="366.4" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#fff">SWD</text>
+<rect x="1040.8" y="560.8" width="49.2" height="204" rx="3" fill="#8d8a80" stroke="#555" stroke-width="1"/>
+<rect x="1023" y="726.74" width="14" height="7" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<path d="M1037 730.24L1096 730.24L1138 768.49L1152 768.49" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="1152" y="757.99" width="180" height="21" rx="4" fill="#d64545" stroke="none" stroke-width="1"/>
+<rect x="1155" y="759.99" width="22" height="17" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1166" y="772.99" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#d64545">1</text>
+<text x="1185" y="773.49" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13.5" font-weight="bold" text-anchor="start" fill="#fff">3V3</text>
+<text x="1324" y="772.99" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#fff">3V3_O 스위치</text>
+<rect x="1023" y="711.74" width="14" height="7" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<path d="M1037 715.24L1096 715.24L1138 744.99L1152 744.99" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="1152" y="734.49" width="180" height="21" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="1155" y="736.49" width="22" height="17" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1166" y="749.49" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#2f6fd6">2</text>
+<text x="1185" y="749.99" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13.5" font-weight="bold" text-anchor="start" fill="#fff">TDO</text>
+<text x="1324" y="749.49" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#fff">SWO</text>
+<rect x="1023" y="696.74" width="14" height="7" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<path d="M1037 700.24L1096 700.24L1138 721.49L1152 721.49" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="1152" y="710.99" width="180" height="21" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="1155" y="712.99" width="22" height="17" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1166" y="725.99" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#2f6fd6">3</text>
+<text x="1185" y="726.49" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13.5" font-weight="bold" text-anchor="start" fill="#fff">TDI</text>
+<rect x="1023" y="681.74" width="14" height="7" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<path d="M1037 685.24L1096 685.24L1138 697.99L1152 697.99" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="1152" y="687.49" width="180" height="21" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="1155" y="689.49" width="22" height="17" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1166" y="702.49" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#2f6fd6">4</text>
+<text x="1185" y="702.99" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13.5" font-weight="bold" text-anchor="start" fill="#fff">TCK</text>
+<text x="1324" y="702.49" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#fff">SWCLK</text>
+<rect x="1023" y="666.74" width="14" height="7" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<path d="M1037 670.24L1096 670.24L1138 674.49L1152 674.49" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="1152" y="663.99" width="180" height="21" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="1155" y="665.99" width="22" height="17" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1166" y="678.99" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#2f6fd6">5</text>
+<text x="1185" y="679.49" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13.5" font-weight="bold" text-anchor="start" fill="#fff">TMS</text>
+<text x="1324" y="678.99" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#fff">SWDIO</text>
+<rect x="1023" y="651.74" width="14" height="7" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<path d="M1037 655.24L1096 655.24L1138 650.99L1152 650.99" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="1152" y="640.49" width="180" height="21" rx="4" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<rect x="1155" y="642.49" width="22" height="17" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1166" y="655.49" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#2f6fd6">6</text>
+<text x="1185" y="655.99" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13.5" font-weight="bold" text-anchor="start" fill="#fff">TRST</text>
+<rect x="1023" y="636.74" width="14" height="7" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<path d="M1037 640.24L1096 640.24L1138 627.49L1152 627.49" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="1152" y="616.99" width="180" height="21" rx="4" fill="#2e9e5b" stroke="none" stroke-width="1"/>
+<rect x="1155" y="618.99" width="22" height="17" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1166" y="631.99" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#2e9e5b">7</text>
+<text x="1185" y="632.49" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13.5" font-weight="bold" text-anchor="start" fill="#fff">T_RX</text>
+<rect x="1023" y="621.74" width="14" height="7" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<path d="M1037 625.24L1096 625.24L1138 603.99L1152 603.99" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="1152" y="593.49" width="180" height="21" rx="4" fill="#2e9e5b" stroke="none" stroke-width="1"/>
+<rect x="1155" y="595.49" width="22" height="17" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1166" y="608.49" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#2e9e5b">8</text>
+<text x="1185" y="608.99" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13.5" font-weight="bold" text-anchor="start" fill="#fff">T_TX</text>
+<rect x="1023" y="606.74" width="14" height="7" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<path d="M1037 610.24L1096 610.24L1138 580.49L1152 580.49" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="1152" y="569.99" width="180" height="21" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="1155" y="571.99" width="22" height="17" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1166" y="584.99" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#3b3b3b">9</text>
+<text x="1185" y="585.49" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13.5" font-weight="bold" text-anchor="start" fill="#fff">GND</text>
+<rect x="1023" y="591.74" width="14" height="7" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<path d="M1037 595.24L1096 595.24L1138 556.99L1152 556.99" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="1152" y="546.49" width="180" height="21" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="1155" y="548.49" width="22" height="17" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1166" y="561.49" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#3b3b3b">10</text>
+<text x="1185" y="561.99" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13.5" font-weight="bold" text-anchor="start" fill="#fff">GND</text>
+<circle cx="1013.2" cy="730.24" r="4.5" fill="#fff" stroke="none"/>
+<text x="1152" y="533.99" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="16" font-weight="bold" text-anchor="start" fill="#222">CN1 · JTAG</text>
+<text x="1254" y="533.99" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#666">1.25 mm 10핀</text>
+<text x="989.2" y="544.74" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#fff">JTAG</text>
+<text x="443.2" y="798.4" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#fff">MCU JTAG</text>
+<rect x="525.14" y="821.3" width="19" height="19" rx="0" fill="#d9b54a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="534.64" cy="830.8" r="5" fill="#fff" stroke="none"/>
+<path d="M534.64 840.8L534.64 882" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="523.64" y="882" width="22" height="76" rx="4" fill="#d64545" stroke="none" stroke-width="1"/>
+<rect x="525.64" y="885" width="18" height="18" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="534.64" y="898" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#d64545">1</text>
+<text x="539.14" y="930.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff" transform="rotate(-90 539.14 930.5)">3V3</text>
+<circle cx="504.16" cy="830.8" r="9.5" fill="#d9b54a" stroke="#7a5d10"/>
+<circle cx="504.16" cy="830.8" r="5" fill="#fff" stroke="none"/>
+<path d="M504.16 840.8L504.16 882" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="493.16" y="882" width="22" height="76" rx="4" fill="#7a4fc9" stroke="none" stroke-width="1"/>
+<rect x="495.16" y="885" width="18" height="18" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="504.16" y="898" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#7a4fc9">2</text>
+<text x="508.66" y="930.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff" transform="rotate(-90 508.66 930.5)">TDO</text>
+<circle cx="473.68" cy="830.8" r="9.5" fill="#d9b54a" stroke="#7a5d10"/>
+<circle cx="473.68" cy="830.8" r="5" fill="#fff" stroke="none"/>
+<path d="M473.68 840.8L473.68 882" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="462.68" y="882" width="22" height="76" rx="4" fill="#7a4fc9" stroke="none" stroke-width="1"/>
+<rect x="464.68" y="885" width="18" height="18" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="473.68" y="898" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#7a4fc9">3</text>
+<text x="478.18" y="930.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff" transform="rotate(-90 478.18 930.5)">TDI</text>
+<circle cx="443.2" cy="830.8" r="9.5" fill="#d9b54a" stroke="#7a5d10"/>
+<circle cx="443.2" cy="830.8" r="5" fill="#fff" stroke="none"/>
+<path d="M443.2 840.8L443.2 882" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="432.2" y="882" width="22" height="76" rx="4" fill="#7a4fc9" stroke="none" stroke-width="1"/>
+<rect x="434.2" y="885" width="18" height="18" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="443.2" y="898" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#7a4fc9">4</text>
+<text x="447.7" y="930.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff" transform="rotate(-90 447.7 930.5)">TCK</text>
+<circle cx="412.72" cy="830.8" r="9.5" fill="#d9b54a" stroke="#7a5d10"/>
+<circle cx="412.72" cy="830.8" r="5" fill="#fff" stroke="none"/>
+<path d="M412.72 840.8L412.72 882" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="401.72" y="882" width="22" height="76" rx="4" fill="#7a4fc9" stroke="none" stroke-width="1"/>
+<rect x="403.72" y="885" width="18" height="18" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="412.72" y="898" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#7a4fc9">5</text>
+<text x="417.22" y="930.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff" transform="rotate(-90 417.22 930.5)">TMS</text>
+<circle cx="382.24" cy="830.8" r="9.5" fill="#d9b54a" stroke="#7a5d10"/>
+<circle cx="382.24" cy="830.8" r="5" fill="#fff" stroke="none"/>
+<path d="M382.24 840.8L382.24 882" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="371.24" y="882" width="22" height="76" rx="4" fill="#7a4fc9" stroke="none" stroke-width="1"/>
+<rect x="373.24" y="885" width="18" height="18" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="382.24" y="898" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#7a4fc9">6</text>
+<text x="386.74" y="930.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff" transform="rotate(-90 386.74 930.5)">RST</text>
+<circle cx="351.76" cy="830.8" r="9.5" fill="#d9b54a" stroke="#7a5d10"/>
+<circle cx="351.76" cy="830.8" r="5" fill="#fff" stroke="none"/>
+<path d="M351.76 840.8L351.76 882" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<rect x="340.76" y="882" width="22" height="76" rx="4" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<rect x="342.76" y="885" width="18" height="18" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="351.76" y="898" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#3b3b3b">7</text>
+<text x="356.26" y="930.5" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff" transform="rotate(-90 356.26 930.5)">GND</text>
+<text x="443.2" y="980" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">H6 · MCU JTAG (이 보드의 MCU 용)</text>
+<text x="443.2" y="998" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#666">2.54 mm 1×7 패드, 부품 없음</text>
+<text x="730" y="900" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#333">3V3_O 를 ON 으로 두면 H5 · CN1 · CN3 의 3V3 핀으로 타깃에 3.3 V 를 공급합니다.</text>
+<text x="730" y="922" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#333">타깃에 자체 전원이 있으면 OFF 로 둡니다.</text>
+<rect x="40" y="1057" width="16" height="16" rx="3" fill="#d64545" stroke="none" stroke-width="1"/>
+<text x="62" y="1070" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#222">전원 (5V · 3V3)</text>
+<rect x="200" y="1057" width="16" height="16" rx="3" fill="#3b3b3b" stroke="none" stroke-width="1"/>
+<text x="222" y="1070" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#222">GND</text>
+<rect x="290" y="1057" width="16" height="16" rx="3" fill="#2f6fd6" stroke="none" stroke-width="1"/>
+<text x="312" y="1070" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#222">JTAG · SWD</text>
+<rect x="425" y="1057" width="16" height="16" rx="3" fill="#2e9e5b" stroke="none" stroke-width="1"/>
+<text x="447" y="1070" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#222">타깃 UART (모든 커넥터 공통)</text>
+<rect x="670" y="1057" width="16" height="16" rx="3" fill="#d9801a" stroke="none" stroke-width="1"/>
+<text x="692" y="1070" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#222">ESP32 자동 다운로드</text>
+<rect x="858" y="1057" width="16" height="16" rx="3" fill="#7a4fc9" stroke="none" stroke-width="1"/>
+<text x="880" y="1070" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#222">이 보드의 MCU 디버그</text>
+<circle cx="48" cy="1094" r="4.5" fill="#fff" stroke="#1f3f75"/>
+<text x="62" y="1099" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#333">1번 핀</text>
+<text x="130" y="1099" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#333">신호는 모두 3.3 V 전용이다. CN1 과 CN3 은 신호를 함께 쓰므로 한 번에 하나만 연결한다.</text>
+</svg>
